@@ -1,3 +1,4 @@
+
 # Autonomous target-following robot
 
 **Control and Automation Engineering · Nong Lam University, Ho Chi Minh City · 2026**
@@ -10,8 +11,35 @@ This two-wheel robot follows a selected person indoors. An Orbbec Astra Mini S s
 
 [Setup and first run](docs/setup.md) · [ROS 2 and UART interfaces](docs/interfaces.md) · [Testing and troubleshooting](docs/testing.md)
 
+## Demonstration
+
+<p align="center">
+  <a href="https://youtu.be/XdFHmGJk5GA">
+    <img src="https://img.youtube.com/vi/XdFHmGJk5GA/0.jpg" width="60%" alt="Autonomous Target-Following Robot Demo">
+  </a>
+</p>
+
+*Click the image to watch the experimental demonstration on YouTube (1 min 20 sec).*
+
+The video demonstrates an indoor experimental trial of the differential-drive mobile robot, including target detection, target locking, autonomous person following, heading adjustment, and distance-based motion control. A remote monitoring interface displays the live camera feed and terminal logs during operation.
+
+### Demonstration Highlights
+
+| Timestamp | Demonstrated Feature |
+| --- | --- |
+| [00:00](https://youtu.be/XdFHmGJk5GA?t=0) | Prototype setup and remote monitoring |
+| [00:06](https://youtu.be/XdFHmGJk5GA?t=6) | Manual RC control (early prototype) |
+| [00:14](https://youtu.be/XdFHmGJk5GA?t=14) | Target detection and locking |
+| [00:27](https://youtu.be/XdFHmGJk5GA?t=27) | Autonomous person following and heading adjustment |
+| [00:41](https://youtu.be/XdFHmGJk5GA?t=41) | Distance-based motion adjustment |
+| [01:08](https://youtu.be/XdFHmGJk5GA?t=68) | Live vision feed and terminal monitoring |
+
+> **Version note:** This video was recorded during an earlier prototype stage that included manual RC control via a FlySky transmitter. The final implementation documented in this repository focuses exclusively on autonomous target following, with manual RC control removed.
+
 ## How it works
+
 ![System architecture](docs/images/system-architecture.png)
+
 ```mermaid
 flowchart TD
     A["Astra Mini S"] -->|RGB and depth| B["YOLOv8n and ByteTrack"]
