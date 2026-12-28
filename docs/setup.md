@@ -13,7 +13,7 @@ With the ROS apt repository configured, run the following in Bash.
 ```bash
 sudo apt update
 sudo apt install git python3-venv ros-jazzy-cv-bridge ros-jazzy-rqt-image-view
-git clone https://github.com/buibob120404/object-tracking-robot.git
+git clone https://github.com/bui-bob/object-tracking-robot.git
 cd object-tracking-robot
 source /opt/ros/jazzy/setup.bash
 /usr/bin/python3 -m venv --system-site-packages .venv
